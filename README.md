@@ -109,3 +109,16 @@ Developed as a data analytics portfolio project
 to demonstrate Python programming, data cleaning,
 data processing and statistical analysis skills.
 
+## Data Visualizations
+
+### 1. Team Performance
+![Team Performance](graphs/team_performance.png)
+
+### 2. Top 10 Run Scorers
+![Top Run Scorers](graphs/top_run_scorers.png)
+
+### 3. Top 10 Wicket Takers
+![Top Wicket Takers](graphs/top_wicket_takers.png)
+
+### 4. Tournament Runs
+![Tournament Runs](graphs/tournament_runs.png)

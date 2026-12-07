@@ -1,0 +1,266 @@
+Match_ID,Date,Team_1,Team_2,Toss_Winner,Toss_Decision,Match_Winner,Win_By_Runs,Win_By_Wickets,Venue,Tournament
+1144483,2019-05-30,England,South Africa,South Africa,field,England,104,0,The Oval,World Cup
+1144484,2019-05-31,Pakistan,West Indies,West Indies,field,West Indies,0,7,Trent Bridge,World Cup
+1144485,2019-06-01,New Zealand,Sri Lanka,New Zealand,field,New Zealand,0,10,"Sophia Gardens, Cardiff",World Cup
+1144487,2019-06-02,Bangladesh,South Africa,South Africa,field,Bangladesh,21,0,The Oval,World Cup
+1144488,2019-06-03,England,Pakistan,England,field,Pakistan,14,0,Trent Bridge,World Cup
+1144490,2019-06-05,India,South Africa,South Africa,bat,India,0,6,"The Rose Bowl, Southampton",World Cup
+1144491,2019-06-05,Bangladesh,New Zealand,New Zealand,field,New Zealand,0,2,The Oval,World Cup
+1144492,2019-06-06,Australia,West Indies,West Indies,field,Australia,15,0,Trent Bridge,World Cup
+1144494,2019-06-08,England,Bangladesh,Bangladesh,field,England,106,0,"Sophia Gardens, Cardiff",World Cup
+1144496,2019-06-09,Australia,India,India,bat,India,36,0,The Oval,World Cup
+1144497,2019-06-10,South Africa,West Indies,West Indies,field,,0,0,"The Rose Bowl, Southampton",World Cup
+1144499,2019-06-12,Australia,Pakistan,Pakistan,field,Australia,41,0,"The County Ground, Taunton",World Cup
+1144501,2019-06-14,England,West Indies,England,field,England,0,8,"The Rose Bowl, Southampton",World Cup
+1144502,2019-06-15,Australia,Sri Lanka,Sri Lanka,field,Australia,87,0,The Oval,World Cup
+1144504,2019-06-16,India,Pakistan,Pakistan,field,India,89,0,Old Trafford,World Cup
+1144505,2019-06-17,Bangladesh,West Indies,Bangladesh,field,Bangladesh,0,7,"The County Ground, Taunton",World Cup
+1144507,2019-06-19,New Zealand,South Africa,New Zealand,field,New Zealand,0,4,Edgbaston,World Cup
+1144508,2019-06-20,Australia,Bangladesh,Australia,bat,Australia,48,0,Trent Bridge,World Cup
+1144509,2019-06-21,England,Sri Lanka,Sri Lanka,bat,Sri Lanka,20,0,Headingley,World Cup
+1144511,2019-06-22,New Zealand,West Indies,West Indies,field,New Zealand,5,0,Old Trafford,World Cup
+1144512,2019-06-23,Pakistan,South Africa,Pakistan,bat,Pakistan,49,0,Lord's,World Cup
+1144514,2019-06-25,England,Australia,England,field,Australia,64,0,Lord's,World Cup
+1144515,2019-06-26,New Zealand,Pakistan,New Zealand,bat,Pakistan,0,6,Edgbaston,World Cup
+1144516,2019-06-27,India,West Indies,India,bat,India,125,0,Old Trafford,World Cup
+1144517,2019-06-28,South Africa,Sri Lanka,South Africa,field,South Africa,0,9,"Riverside Ground, Chester-le-Street",World Cup
+1144519,2019-06-29,Australia,New Zealand,Australia,bat,Australia,86,0,Lord's,World Cup
+1144520,2019-06-30,England,India,England,bat,England,31,0,Edgbaston,World Cup
+1144521,2019-07-01,Sri Lanka,West Indies,West Indies,field,Sri Lanka,23,0,"Riverside Ground, Chester-le-Street",World Cup
+1144522,2019-07-02,Bangladesh,India,India,bat,India,28,0,Edgbaston,World Cup
+1144523,2019-07-03,England,New Zealand,England,bat,England,119,0,"Riverside Ground, Chester-le-Street",World Cup
+1144525,2019-07-05,Bangladesh,Pakistan,Pakistan,bat,Pakistan,94,0,Lord's,World Cup
+1144526,2019-07-06,India,Sri Lanka,Sri Lanka,bat,India,0,7,Headingley,World Cup
+1144527,2019-07-06,Australia,South Africa,South Africa,bat,South Africa,10,0,Old Trafford,World Cup
+1144528,2019-07-09,India,New Zealand,New Zealand,bat,New Zealand,18,0,Old Trafford,World Cup
+1144529,2019-07-11,Australia,England,Australia,bat,England,0,8,Edgbaston,World Cup
+1144530,2019-07-14,England,New Zealand,New Zealand,bat,,0,0,Lord's,World Cup
+1384392,2023-10-05,England,New Zealand,New Zealand,field,New Zealand,0,9,"Narendra Modi Stadium, Ahmedabad",ICC Cricket World Cup
+1384393,2023-10-06,Pakistan,Netherlands,Netherlands,field,Pakistan,81,0,"Rajiv Gandhi International Stadium, Uppal",ICC Cricket World Cup
+1384395,2023-10-07,South Africa,Sri Lanka,Sri Lanka,field,South Africa,102,0,Arun Jaitley Stadium,ICC Cricket World Cup
+1384396,2023-10-08,Australia,India,Australia,bat,India,0,6,MA Chidambaram Stadium,ICC Cricket World Cup
+1384397,2023-10-09,New Zealand,Netherlands,Netherlands,field,New Zealand,99,0,"Rajiv Gandhi International Stadium, Uppal",ICC Cricket World Cup
+1384398,2023-10-10,England,Bangladesh,Bangladesh,field,England,137,0,"Himachal Pradesh Cricket Association Stadium, Dharamsala",ICC Cricket World Cup
+1384399,2023-10-10,Sri Lanka,Pakistan,Sri Lanka,bat,Pakistan,0,6,"Rajiv Gandhi International Stadium, Uppal",ICC Cricket World Cup
+1384401,2023-10-12,South Africa,Australia,Australia,field,South Africa,134,0,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",ICC Cricket World Cup
+1384402,2023-10-13,Bangladesh,New Zealand,New Zealand,field,New Zealand,0,8,MA Chidambaram Stadium,ICC Cricket World Cup
+1384403,2023-10-14,Pakistan,India,India,field,India,0,7,"Narendra Modi Stadium, Ahmedabad",ICC Cricket World Cup
+1384405,2023-10-16,Sri Lanka,Australia,Sri Lanka,bat,Australia,0,5,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",ICC Cricket World Cup
+1384406,2023-10-17,Netherlands,South Africa,South Africa,field,Netherlands,38,0,"Himachal Pradesh Cricket Association Stadium, Dharamsala",ICC Cricket World Cup
+1384408,2023-10-19,Bangladesh,India,Bangladesh,bat,India,0,7,"Maharashtra Cricket Association Stadium, Pune",ICC Cricket World Cup
+1384409,2023-10-20,Australia,Pakistan,Pakistan,field,Australia,62,0,"M Chinnaswamy Stadium, Bengaluru",ICC Cricket World Cup
+1384410,2023-10-21,Netherlands,Sri Lanka,Netherlands,bat,Sri Lanka,0,5,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",ICC Cricket World Cup
+1384411,2023-10-21,South Africa,England,England,field,South Africa,229,0,"Wankhede Stadium, Mumbai",ICC Cricket World Cup
+1384412,2023-10-22,New Zealand,India,India,field,India,0,4,"Himachal Pradesh Cricket Association Stadium, Dharamsala",ICC Cricket World Cup
+1384414,2023-10-24,South Africa,Bangladesh,South Africa,bat,South Africa,149,0,"Wankhede Stadium, Mumbai",ICC Cricket World Cup
+1384415,2023-10-25,Australia,Netherlands,Australia,bat,Australia,309,0,Arun Jaitley Stadium,ICC Cricket World Cup
+1384416,2023-10-26,England,Sri Lanka,England,bat,Sri Lanka,0,8,"M Chinnaswamy Stadium, Bengaluru",ICC Cricket World Cup
+1384417,2023-10-27,Pakistan,South Africa,Pakistan,bat,South Africa,0,1,MA Chidambaram Stadium,ICC Cricket World Cup
+1384418,2023-10-28,Australia,New Zealand,New Zealand,field,Australia,5,0,"Himachal Pradesh Cricket Association Stadium, Dharamsala",ICC Cricket World Cup
+1384419,2023-10-28,Netherlands,Bangladesh,Netherlands,bat,Netherlands,87,0,"Eden Gardens, Kolkata",ICC Cricket World Cup
+1384420,2023-10-29,India,England,England,field,India,100,0,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",ICC Cricket World Cup
+1384422,2023-10-31,Bangladesh,Pakistan,Bangladesh,bat,Pakistan,0,7,"Eden Gardens, Kolkata",ICC Cricket World Cup
+1384423,2023-11-01,South Africa,New Zealand,New Zealand,field,South Africa,190,0,"Maharashtra Cricket Association Stadium, Pune",ICC Cricket World Cup
+1384424,2023-11-02,India,Sri Lanka,Sri Lanka,field,India,302,0,"Wankhede Stadium, Mumbai",ICC Cricket World Cup
+1384426,2023-11-04,New Zealand,Pakistan,Pakistan,field,Pakistan,21,0,"M Chinnaswamy Stadium, Bengaluru",ICC Cricket World Cup
+1384427,2023-11-04,Australia,England,England,field,Australia,33,0,"Narendra Modi Stadium, Ahmedabad",ICC Cricket World Cup
+1384428,2023-11-05,India,South Africa,India,bat,India,243,0,"Eden Gardens, Kolkata",ICC Cricket World Cup
+1384429,2023-11-06,Sri Lanka,Bangladesh,Bangladesh,field,Bangladesh,0,3,Arun Jaitley Stadium,ICC Cricket World Cup
+1384431,2023-11-08,England,Netherlands,England,bat,England,160,0,"Maharashtra Cricket Association Stadium, Pune",ICC Cricket World Cup
+1384432,2023-11-09,Sri Lanka,New Zealand,New Zealand,field,New Zealand,0,5,"M Chinnaswamy Stadium, Bengaluru",ICC Cricket World Cup
+1384434,2023-11-11,Bangladesh,Australia,Australia,field,Australia,0,8,"Maharashtra Cricket Association Stadium, Pune",ICC Cricket World Cup
+1384435,2023-11-11,England,Pakistan,England,bat,England,93,0,"Eden Gardens, Kolkata",ICC Cricket World Cup
+1384436,2023-11-12,India,Netherlands,India,bat,India,160,0,"M Chinnaswamy Stadium, Bengaluru",ICC Cricket World Cup
+1384437,2023-11-15,India,New Zealand,India,bat,India,70,0,"Wankhede Stadium, Mumbai",ICC Cricket World Cup
+1384438,2023-11-16,South Africa,Australia,South Africa,bat,Australia,0,3,"Eden Gardens, Kolkata",ICC Cricket World Cup
+1384439,2023-11-19,India,Australia,Australia,field,Australia,0,6,"Narendra Modi Stadium, Ahmedabad",ICC Cricket World Cup
+247457,2007-03-13,West Indies,Pakistan,Pakistan,field,West Indies,54,0,Sabina Park,ICC World Cup
+247458,2007-03-14,Australia,Scotland,Scotland,field,Australia,203,0,"Warner Park, St Kitts",ICC World Cup
+247460,2007-03-15,Bermuda,Sri Lanka,Sri Lanka,bat,Sri Lanka,243,0,"Queen's Park Oval, Port of Spain, Trinidad",ICC World Cup
+247461,2007-03-15,Ireland,Zimbabwe,Zimbabwe,field,,0,0,Sabina Park,ICC World Cup
+247462,2007-03-16,Netherlands,South Africa,Netherlands,field,South Africa,221,0,"Warner Park, St Kitts",ICC World Cup
+247463,2007-03-16,England,New Zealand,New Zealand,field,New Zealand,0,6,"Beausejour Stadium, Gros Islet, St Lucia",ICC World Cup
+247464,2007-03-17,Bangladesh,India,India,bat,Bangladesh,0,5,"Queen's Park Oval, Port of Spain, Trinidad",ICC World Cup
+247465,2007-03-17,Ireland,Pakistan,Ireland,field,Ireland,0,3,Sabina Park,ICC World Cup
+247466,2007-03-18,Australia,Netherlands,Australia,bat,Australia,229,0,"Warner Park, St Kitts",ICC World Cup
+247467,2007-03-18,Canada,England,Canada,field,England,51,0,"Beausejour Stadium, Gros Islet, St Lucia",ICC World Cup
+247468,2007-03-19,Bermuda,India,Bermuda,field,India,257,0,"Queen's Park Oval, Port of Spain, Trinidad",ICC World Cup
+247469,2007-03-19,West Indies,Zimbabwe,West Indies,field,West Indies,0,6,Sabina Park,ICC World Cup
+247470,2007-03-20,Scotland,South Africa,South Africa,field,South Africa,0,7,"Warner Park, St Kitts",ICC World Cup
+247471,2007-03-20,Kenya,New Zealand,Kenya,field,New Zealand,148,0,"Beausejour Stadium, Gros Islet, St Lucia",ICC World Cup
+247472,2007-03-21,Bangladesh,Sri Lanka,Bangladesh,field,Sri Lanka,198,0,"Queen's Park Oval, Port of Spain, Trinidad",ICC World Cup
+247473,2007-03-21,Pakistan,Zimbabwe,Zimbabwe,field,Pakistan,93,0,Sabina Park,ICC World Cup
+247474,2007-03-22,Netherlands,Scotland,Netherlands,field,Netherlands,0,8,"Warner Park, St Kitts",ICC World Cup
+247475,2007-03-22,Canada,New Zealand,Canada,field,New Zealand,114,0,"Beausejour Stadium, Gros Islet, St Lucia",ICC World Cup
+247476,2007-03-23,India,Sri Lanka,India,field,Sri Lanka,69,0,"Queen's Park Oval, Port of Spain, Trinidad",ICC World Cup
+247477,2007-03-23,West Indies,Ireland,Ireland,bat,West Indies,0,8,Sabina Park,ICC World Cup
+247478,2007-03-24,Australia,South Africa,South Africa,field,Australia,83,0,"Warner Park, St Kitts",ICC World Cup
+247479,2007-03-24,England,Kenya,Kenya,bat,England,0,7,"Beausejour Stadium, Gros Islet, St Lucia",ICC World Cup
+247480,2007-03-25,Bangladesh,Bermuda,Bangladesh,field,Bangladesh,0,7,"Queen's Park Oval, Port of Spain, Trinidad",ICC World Cup
+247481,2007-03-27,West Indies,Australia,West Indies,field,Australia,103,0,"Sir Vivian Richards Stadium, North Sound, Antigua",ICC World Cup
+247482,2007-03-28,South Africa,Sri Lanka,Sri Lanka,bat,South Africa,0,1,"Providence Stadium, Guyana",ICC World Cup
+247483,2007-03-29,West Indies,New Zealand,New Zealand,field,New Zealand,0,7,"Sir Vivian Richards Stadium, North Sound, Antigua",ICC World Cup
+247484,2007-03-30,England,Ireland,England,bat,England,48,0,"Providence Stadium, Guyana",ICC World Cup
+247485,2007-03-31,Australia,Bangladesh,Australia,field,Australia,0,10,"Sir Vivian Richards Stadium, North Sound, Antigua",ICC World Cup
+247486,2007-04-01,West Indies,Sri Lanka,West Indies,field,Sri Lanka,113,0,"Providence Stadium, Guyana",ICC World Cup
+247487,2007-04-02,Bangladesh,New Zealand,New Zealand,field,New Zealand,0,9,"Sir Vivian Richards Stadium, North Sound, Antigua",ICC World Cup
+247488,2007-04-03,Ireland,South Africa,South Africa,field,South Africa,0,7,"Providence Stadium, Guyana",ICC World Cup
+247489,2007-04-04,England,Sri Lanka,England,field,Sri Lanka,2,0,"Sir Vivian Richards Stadium, North Sound, Antigua",ICC World Cup
+247490,2007-04-07,Bangladesh,South Africa,South Africa,field,Bangladesh,67,0,"Providence Stadium, Guyana",ICC World Cup
+247491,2007-04-08,Australia,England,England,bat,Australia,0,7,"Sir Vivian Richards Stadium, North Sound, Antigua",ICC World Cup
+247492,2007-04-09,Ireland,New Zealand,New Zealand,bat,New Zealand,129,0,"Providence Stadium, Guyana",ICC World Cup
+247493,2007-04-10,West Indies,South Africa,West Indies,field,South Africa,67,0,"National Cricket Stadium, St George's, Grenada",ICC World Cup
+247494,2007-04-11,Bangladesh,England,England,field,England,0,4,Kensington Oval,ICC World Cup
+247495,2007-04-12,New Zealand,Sri Lanka,New Zealand,bat,Sri Lanka,0,6,"National Cricket Stadium, St George's, Grenada",ICC World Cup
+247496,2007-04-13,Australia,Ireland,Australia,field,Australia,0,9,Kensington Oval,ICC World Cup
+247497,2007-04-14,New Zealand,South Africa,New Zealand,field,New Zealand,0,5,"National Cricket Stadium, St George's, Grenada",ICC World Cup
+247498,2007-04-15,Bangladesh,Ireland,Ireland,bat,Ireland,74,0,Kensington Oval,ICC World Cup
+247499,2007-04-16,Australia,Sri Lanka,Sri Lanka,bat,Australia,0,7,"National Cricket Stadium, St George's, Grenada",ICC World Cup
+247500,2007-04-17,England,South Africa,England,bat,South Africa,0,9,Kensington Oval,ICC World Cup
+247501,2007-04-18,Ireland,Sri Lanka,Sri Lanka,field,Sri Lanka,0,8,"National Cricket Stadium, St George's, Grenada",ICC World Cup
+247502,2007-04-19,West Indies,Bangladesh,Bangladesh,field,West Indies,99,0,Kensington Oval,ICC World Cup
+247503,2007-04-20,Australia,New Zealand,Australia,bat,Australia,215,0,"National Cricket Stadium, St George's, Grenada",ICC World Cup
+247504,2007-04-21,West Indies,England,England,field,England,0,1,Kensington Oval,ICC World Cup
+247505,2007-04-24,New Zealand,Sri Lanka,Sri Lanka,bat,Sri Lanka,81,0,Sabina Park,ICC World Cup
+247506,2007-04-25,Australia,South Africa,South Africa,bat,Australia,0,7,"Beausejour Stadium, Gros Islet, St Lucia",ICC World Cup
+247507,2007-04-28,Australia,Sri Lanka,Australia,bat,Australia,53,0,Kensington Oval,ICC World Cup
+433558,2011-02-19,Bangladesh,India,Bangladesh,field,India,87,0,"Shere Bangla National Stadium, Mirpur",ICC Cricket World Cup
+433559,2011-02-20,Kenya,New Zealand,Kenya,bat,New Zealand,0,10,MA Chidambaram Stadium,ICC Cricket World Cup
+433560,2011-02-20,Sri Lanka,Canada,Sri Lanka,bat,Sri Lanka,210,0,"Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa, Hambantota",ICC Cricket World Cup
+433561,2011-02-21,Australia,Zimbabwe,Australia,bat,Australia,91,0,"Sardar Patel Stadium, Motera, Ahmedabad",ICC Cricket World Cup
+433562,2011-02-22,England,Netherlands,Netherlands,bat,England,0,6,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",ICC Cricket World Cup
+433563,2011-02-23,Kenya,Pakistan,Pakistan,bat,Pakistan,205,0,"Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa, Hambantota",ICC Cricket World Cup
+433564,2011-02-24,South Africa,West Indies,South Africa,field,South Africa,0,7,"Feroz Shah Kotla, Delhi",ICC Cricket World Cup
+433565,2011-02-25,Australia,New Zealand,Australia,field,Australia,0,7,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",ICC Cricket World Cup
+433566,2011-02-25,Bangladesh,Ireland,Bangladesh,bat,Bangladesh,27,0,"Shere Bangla National Stadium, Mirpur",ICC Cricket World Cup
+433567,2011-02-26,Sri Lanka,Pakistan,Pakistan,bat,Pakistan,11,0,"R Premadasa Stadium, Colombo",ICC Cricket World Cup
+433568,2011-02-27,India,England,India,bat,,0,0,"M Chinnaswamy Stadium, Bangalore",ICC Cricket World Cup
+433569,2011-02-28,Netherlands,West Indies,Netherlands,field,West Indies,215,0,"Feroz Shah Kotla, Delhi",ICC Cricket World Cup
+433570,2011-02-28,Canada,Zimbabwe,Zimbabwe,bat,Zimbabwe,175,0,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",ICC Cricket World Cup
+433571,2011-03-01,Sri Lanka,Kenya,Kenya,bat,Sri Lanka,0,9,"R Premadasa Stadium, Colombo",ICC Cricket World Cup
+433572,2011-03-02,England,Ireland,England,bat,Ireland,0,3,"M Chinnaswamy Stadium, Bangalore",ICC Cricket World Cup
+433573,2011-03-03,Netherlands,South Africa,Netherlands,field,South Africa,231,0,"Punjab Cricket Association Stadium, Mohali, Chandigarh",ICC Cricket World Cup
+433574,2011-03-03,Canada,Pakistan,Pakistan,bat,Pakistan,46,0,"R Premadasa Stadium, Colombo",ICC Cricket World Cup
+433575,2011-03-04,New Zealand,Zimbabwe,Zimbabwe,bat,New Zealand,0,10,"Sardar Patel Stadium, Motera, Ahmedabad",ICC Cricket World Cup
+433576,2011-03-04,Bangladesh,West Indies,Bangladesh,bat,West Indies,0,9,"Shere Bangla National Stadium, Mirpur",ICC Cricket World Cup
+433577,2011-03-05,Sri Lanka,Australia,Sri Lanka,bat,,0,0,"R Premadasa Stadium, Colombo",ICC Cricket World Cup
+433578,2011-03-06,India,Ireland,India,field,India,0,5,"M Chinnaswamy Stadium, Bangalore",ICC Cricket World Cup
+433579,2011-03-06,England,South Africa,England,bat,England,6,0,MA Chidambaram Stadium,ICC Cricket World Cup
+433580,2011-03-07,Canada,Kenya,Kenya,bat,Canada,0,5,"Feroz Shah Kotla, Delhi",ICC Cricket World Cup
+433581,2011-03-08,New Zealand,Pakistan,New Zealand,bat,New Zealand,110,0,Pallekele International Cricket Stadium,ICC Cricket World Cup
+433582,2011-03-09,India,Netherlands,Netherlands,bat,India,0,5,"Feroz Shah Kotla, Delhi",ICC Cricket World Cup
+433583,2011-03-10,Sri Lanka,Zimbabwe,Zimbabwe,field,Sri Lanka,139,0,Pallekele International Cricket Stadium,ICC Cricket World Cup
+433584,2011-03-11,Ireland,West Indies,Ireland,field,West Indies,44,0,"Punjab Cricket Association Stadium, Mohali, Chandigarh",ICC Cricket World Cup
+433585,2011-03-11,Bangladesh,England,Bangladesh,field,Bangladesh,0,2,"Zahur Ahmed Chowdhury Stadium, Chittagong",ICC Cricket World Cup
+433586,2011-03-12,India,South Africa,India,bat,South Africa,0,3,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",ICC Cricket World Cup
+433587,2011-03-13,Canada,New Zealand,Canada,field,New Zealand,97,0,"Wankhede Stadium, Mumbai",ICC Cricket World Cup
+433588,2011-03-13,Australia,Kenya,Australia,bat,Australia,60,0,"M Chinnaswamy Stadium, Bangalore",ICC Cricket World Cup
+433589,2011-03-14,Pakistan,Zimbabwe,Zimbabwe,bat,Pakistan,0,7,Pallekele International Cricket Stadium,ICC Cricket World Cup
+433590,2011-03-14,Bangladesh,Netherlands,Netherlands,bat,Bangladesh,0,6,"Zahur Ahmed Chowdhury Stadium, Chittagong",ICC Cricket World Cup
+433591,2011-03-15,Ireland,South Africa,Ireland,field,South Africa,131,0,"Eden Gardens, Kolkata",ICC Cricket World Cup
+433592,2011-03-16,Australia,Canada,Canada,bat,Australia,0,7,"M Chinnaswamy Stadium, Bangalore",ICC Cricket World Cup
+433593,2011-03-17,England,West Indies,England,bat,England,18,0,MA Chidambaram Stadium,ICC Cricket World Cup
+433594,2011-03-18,New Zealand,Sri Lanka,Sri Lanka,bat,Sri Lanka,112,0,"Wankhede Stadium, Mumbai",ICC Cricket World Cup
+433595,2011-03-18,Ireland,Netherlands,Ireland,field,Ireland,0,6,"Eden Gardens, Kolkata",ICC Cricket World Cup
+433596,2011-03-19,Australia,Pakistan,Australia,bat,Pakistan,0,4,"R Premadasa Stadium, Colombo",ICC Cricket World Cup
+433597,2011-03-19,Bangladesh,South Africa,South Africa,bat,South Africa,206,0,"Shere Bangla National Stadium, Mirpur",ICC Cricket World Cup
+433598,2011-03-20,Kenya,Zimbabwe,Zimbabwe,bat,Zimbabwe,161,0,"Eden Gardens, Kolkata",ICC Cricket World Cup
+433599,2011-03-20,India,West Indies,India,bat,India,80,0,MA Chidambaram Stadium,ICC Cricket World Cup
+433600,2011-03-23,Pakistan,West Indies,West Indies,bat,Pakistan,0,10,"Shere Bangla National Stadium, Mirpur",ICC Cricket World Cup
+433601,2011-03-24,India,Australia,Australia,bat,India,0,5,"Sardar Patel Stadium, Motera, Ahmedabad",ICC Cricket World Cup
+433602,2011-03-25,New Zealand,South Africa,New Zealand,bat,New Zealand,49,0,"Shere Bangla National Stadium, Mirpur",ICC Cricket World Cup
+433603,2011-03-26,Sri Lanka,England,England,bat,Sri Lanka,0,10,"R Premadasa Stadium, Colombo",ICC Cricket World Cup
+433604,2011-03-29,Sri Lanka,New Zealand,New Zealand,bat,Sri Lanka,0,5,"R Premadasa Stadium, Colombo",ICC Cricket World Cup
+433605,2011-03-30,India,Pakistan,India,bat,India,29,0,"Punjab Cricket Association Stadium, Mohali, Chandigarh",ICC Cricket World Cup
+433606,2011-04-02,India,Sri Lanka,Sri Lanka,bat,India,0,6,"Wankhede Stadium, Mumbai",ICC Cricket World Cup
+65235,2003-02-09,West Indies,South Africa,West Indies,bat,West Indies,3,0,"Newlands, Cape Town",ICC World Cup
+65236,2003-02-10,Zimbabwe,Namibia,Namibia,field,Zimbabwe,86,0,Harare Sports Club,ICC World Cup
+65237,2003-02-10,Sri Lanka,New Zealand,New Zealand,field,Sri Lanka,47,0,"Mangaung Oval, Bloemfontein",ICC World Cup
+65238,2003-02-11,Australia,Pakistan,Pakistan,field,Australia,82,0,"Wanderers Stadium, Johannesburg",ICC World Cup
+65239,2003-02-11,Canada,Bangladesh,Canada,bat,Canada,60,0,"Kingsmead, Durban",ICC World Cup
+65240,2003-02-12,Kenya,South Africa,Kenya,bat,South Africa,0,10,"North West Cricket Stadium, Potchefstroom",ICC World Cup
+65241,2003-02-12,India,Netherlands,India,bat,India,68,0,"Boland Park, Paarl",ICC World Cup
+65242,2003-02-13,New Zealand,West Indies,West Indies,field,New Zealand,20,0,"St George's Park, Port Elizabeth",ICC World Cup
+65244,2003-02-15,India,Australia,India,bat,Australia,0,9,"SuperSport Park, Centurion",ICC World Cup
+65245,2003-02-15,Canada,Kenya,Canada,bat,Kenya,0,4,"Newlands, Cape Town",ICC World Cup
+65246,2003-02-16,Netherlands,England,England,field,England,0,6,"Buffalo Park, East London",ICC World Cup
+65247,2003-02-16,Pakistan,Namibia,Pakistan,bat,Pakistan,171,0,"Diamond Oval, Kimberley",ICC World Cup
+65248,2003-02-16,South Africa,New Zealand,South Africa,bat,New Zealand,0,9,"Wanderers Stadium, Johannesburg",ICC World Cup
+65249,2003-02-18,West Indies,Bangladesh,Bangladesh,field,,0,0,"Willowmoore Park, Benoni",ICC World Cup
+65250,2003-02-19,India,Zimbabwe,Zimbabwe,field,India,83,0,Harare Sports Club,ICC World Cup
+65251,2003-02-19,Canada,Sri Lanka,Sri Lanka,field,Sri Lanka,0,9,"Boland Park, Paarl",ICC World Cup
+65252,2003-02-19,England,Namibia,Namibia,field,England,55,0,"St George's Park, Port Elizabeth",ICC World Cup
+65254,2003-02-22,Bangladesh,South Africa,South Africa,field,South Africa,0,10,"Mangaung Oval, Bloemfontein",ICC World Cup
+65255,2003-02-22,England,Pakistan,England,bat,England,112,0,"Newlands, Cape Town",ICC World Cup
+65256,2003-02-23,Canada,West Indies,West Indies,field,West Indies,0,7,"SuperSport Park, Centurion",ICC World Cup
+65257,2003-02-23,India,Namibia,Namibia,field,India,181,0,"City Oval, Pietermaritzburg",ICC World Cup
+65258,2003-02-24,Kenya,Sri Lanka,Sri Lanka,field,Kenya,53,0,"Gymkhana Club Ground, Nairobi",ICC World Cup
+65259,2003-02-24,Zimbabwe,Australia,Zimbabwe,bat,Australia,0,7,"Queens Sports Club, Bulawayo",ICC World Cup
+65260,2003-02-25,Pakistan,Netherlands,Netherlands,field,Pakistan,97,0,"Boland Park, Paarl",ICC World Cup
+65261,2003-02-26,Bangladesh,New Zealand,Bangladesh,bat,New Zealand,0,7,"Diamond Oval, Kimberley",ICC World Cup
+65262,2003-02-26,India,England,India,bat,India,82,0,"Kingsmead, Durban",ICC World Cup
+65263,2003-02-27,Australia,Namibia,Australia,bat,Australia,256,0,"North West Cricket Stadium, Potchefstroom",ICC World Cup
+65264,2003-02-27,South Africa,Canada,Canada,field,South Africa,118,0,"Buffalo Park, East London",ICC World Cup
+65265,2003-02-28,Zimbabwe,Netherlands,Netherlands,field,Zimbabwe,99,0,"Queens Sports Club, Bulawayo",ICC World Cup
+65266,2003-02-28,Sri Lanka,West Indies,Sri Lanka,bat,Sri Lanka,6,0,"Newlands, Cape Town",ICC World Cup
+65267,2003-03-01,Kenya,Bangladesh,Kenya,bat,Kenya,32,0,"Wanderers Stadium, Johannesburg",ICC World Cup
+65268,2003-03-01,Pakistan,India,Pakistan,bat,India,0,6,"SuperSport Park, Centurion",ICC World Cup
+65269,2003-03-02,England,Australia,England,bat,Australia,0,2,"St George's Park, Port Elizabeth",ICC World Cup
+65270,2003-03-03,Canada,New Zealand,New Zealand,field,New Zealand,0,5,"Willowmoore Park, Benoni",ICC World Cup
+65271,2003-03-03,Netherlands,Namibia,Netherlands,bat,Netherlands,64,0,"Mangaung Oval, Bloemfontein",ICC World Cup
+65272,2003-03-03,Sri Lanka,South Africa,Sri Lanka,bat,,0,0,"Kingsmead, Durban",ICC World Cup
+65273,2003-03-04,Pakistan,Zimbabwe,Pakistan,bat,,0,0,"Queens Sports Club, Bulawayo",ICC World Cup
+65275,2003-03-07,Australia,Sri Lanka,Australia,bat,Australia,96,0,"SuperSport Park, Centurion",ICC World Cup
+65276,2003-03-07,Kenya,India,Kenya,bat,India,0,6,"Newlands, Cape Town",ICC World Cup
+65277,2003-03-08,Zimbabwe,New Zealand,Zimbabwe,bat,New Zealand,0,6,"Mangaung Oval, Bloemfontein",ICC World Cup
+65278,2003-03-10,India,Sri Lanka,Sri Lanka,field,India,183,0,"Wanderers Stadium, Johannesburg",ICC World Cup
+65279,2003-03-11,Australia,New Zealand,New Zealand,field,Australia,96,0,"St George's Park, Port Elizabeth",ICC World Cup
+65280,2003-03-12,Zimbabwe,Kenya,Zimbabwe,bat,Kenya,0,7,"Mangaung Oval, Bloemfontein",ICC World Cup
+65281,2003-03-14,New Zealand,India,India,field,India,0,7,"SuperSport Park, Centurion",ICC World Cup
+65282,2003-03-15,Sri Lanka,Zimbabwe,Sri Lanka,bat,Sri Lanka,74,0,"Buffalo Park, East London",ICC World Cup
+65283,2003-03-15,Kenya,Australia,Australia,field,Australia,0,5,"Kingsmead, Durban",ICC World Cup
+65284,2003-03-18,Australia,Sri Lanka,Australia,bat,Australia,48,0,"St George's Park, Port Elizabeth",ICC World Cup
+65285,2003-03-20,India,Kenya,India,bat,India,91,0,"Kingsmead, Durban",ICC World Cup
+65286,2003-03-23,Australia,India,India,field,Australia,125,0,"Wanderers Stadium, Johannesburg",ICC World Cup
+656399,2015-02-14,New Zealand,Sri Lanka,Sri Lanka,field,New Zealand,98,0,"Hagley Oval, Christchurch",ICC Cricket World Cup
+656401,2015-02-14,Australia,England,England,field,Australia,111,0,Melbourne Cricket Ground,ICC Cricket World Cup
+656403,2015-02-15,South Africa,Zimbabwe,Zimbabwe,field,South Africa,62,0,"Seddon Park, Hamilton",ICC Cricket World Cup
+656405,2015-02-15,India,Pakistan,India,bat,India,76,0,Adelaide Oval,ICC Cricket World Cup
+656407,2015-02-16,Ireland,West Indies,Ireland,field,Ireland,0,4,"Saxton Oval, Nelson",ICC Cricket World Cup
+656409,2015-02-17,New Zealand,Scotland,New Zealand,field,New Zealand,0,3,"University Oval, Dunedin",ICC Cricket World Cup
+656413,2015-02-19,United Arab Emirates,Zimbabwe,Zimbabwe,field,Zimbabwe,0,4,"Saxton Oval, Nelson",ICC Cricket World Cup
+656415,2015-02-20,New Zealand,England,England,bat,New Zealand,0,8,"Westpac Stadium, Wellington",ICC Cricket World Cup
+656417,2015-02-21,Pakistan,West Indies,Pakistan,field,West Indies,150,0,"Hagley Oval, Christchurch",ICC Cricket World Cup
+656423,2015-02-22,India,South Africa,India,bat,India,130,0,Melbourne Cricket Ground,ICC Cricket World Cup
+656425,2015-02-23,England,Scotland,Scotland,field,England,119,0,"Hagley Oval, Christchurch",ICC Cricket World Cup
+656427,2015-02-24,West Indies,Zimbabwe,West Indies,bat,West Indies,73,0,"Manuka Oval, Canberra",ICC Cricket World Cup
+656429,2015-02-25,Ireland,United Arab Emirates,Ireland,field,Ireland,0,2,Brisbane Cricket Ground,ICC Cricket World Cup
+656433,2015-02-26,Bangladesh,Sri Lanka,Sri Lanka,bat,Sri Lanka,92,0,Melbourne Cricket Ground,ICC Cricket World Cup
+656435,2015-02-27,South Africa,West Indies,South Africa,bat,South Africa,257,0,Sydney Cricket Ground,ICC Cricket World Cup
+656437,2015-02-28,New Zealand,Australia,Australia,bat,New Zealand,0,1,"Eden Park, Auckland",ICC Cricket World Cup
+656439,2015-02-28,India,United Arab Emirates,United Arab Emirates,bat,India,0,9,"WACA, Perth",ICC Cricket World Cup
+656441,2015-03-01,England,Sri Lanka,England,bat,Sri Lanka,0,9,"Westpac Stadium, Wellington",ICC Cricket World Cup
+656443,2015-03-01,Pakistan,Zimbabwe,Pakistan,bat,Pakistan,20,0,Brisbane Cricket Ground,ICC Cricket World Cup
+656445,2015-03-03,Ireland,South Africa,South Africa,bat,South Africa,201,0,"Manuka Oval, Canberra",ICC Cricket World Cup
+656447,2015-03-04,Pakistan,United Arab Emirates,United Arab Emirates,field,Pakistan,129,0,"McLean Park, Napier",ICC Cricket World Cup
+656451,2015-03-05,Bangladesh,Scotland,Bangladesh,field,Bangladesh,0,6,"Saxton Oval, Nelson",ICC Cricket World Cup
+656453,2015-03-06,India,West Indies,West Indies,bat,India,0,4,"WACA, Perth",ICC Cricket World Cup
+656455,2015-03-07,Pakistan,South Africa,South Africa,field,Pakistan,29,0,"Eden Park, Auckland",ICC Cricket World Cup
+656457,2015-03-07,Ireland,Zimbabwe,Zimbabwe,field,Ireland,5,0,"Bellerive Oval, Hobart",ICC Cricket World Cup
+656461,2015-03-08,Australia,Sri Lanka,Australia,bat,Australia,64,0,Sydney Cricket Ground,ICC Cricket World Cup
+656463,2015-03-09,Bangladesh,England,England,field,Bangladesh,15,0,Adelaide Oval,ICC Cricket World Cup
+656465,2015-03-10,India,Ireland,Ireland,bat,India,0,8,"Seddon Park, Hamilton",ICC Cricket World Cup
+656467,2015-03-11,Scotland,Sri Lanka,Sri Lanka,bat,Sri Lanka,148,0,"Bellerive Oval, Hobart",ICC Cricket World Cup
+656469,2015-03-12,South Africa,United Arab Emirates,United Arab Emirates,field,South Africa,146,0,"Westpac Stadium, Wellington",ICC Cricket World Cup
+656471,2015-03-13,New Zealand,Bangladesh,New Zealand,field,New Zealand,0,3,"Seddon Park, Hamilton",ICC Cricket World Cup
+656475,2015-03-14,India,Zimbabwe,India,field,India,0,6,"Eden Park, Auckland",ICC Cricket World Cup
+656477,2015-03-14,Australia,Scotland,Australia,field,Australia,0,7,"Bellerive Oval, Hobart",ICC Cricket World Cup
+656479,2015-03-15,United Arab Emirates,West Indies,West Indies,field,West Indies,0,6,"McLean Park, Napier",ICC Cricket World Cup
+656481,2015-03-15,Ireland,Pakistan,Ireland,bat,Pakistan,0,7,Adelaide Oval,ICC Cricket World Cup
+656483,2015-03-18,South Africa,Sri Lanka,Sri Lanka,bat,South Africa,0,9,Sydney Cricket Ground,ICC Cricket World Cup
+656485,2015-03-19,Bangladesh,India,India,bat,India,109,0,Melbourne Cricket Ground,ICC Cricket World Cup
+656487,2015-03-20,Australia,Pakistan,Pakistan,bat,Australia,0,6,Adelaide Oval,ICC Cricket World Cup
+656489,2015-03-21,New Zealand,West Indies,New Zealand,bat,New Zealand,143,0,"Westpac Stadium, Wellington",ICC Cricket World Cup
+656491,2015-03-24,New Zealand,South Africa,South Africa,bat,New Zealand,0,4,"Eden Park, Auckland",ICC Cricket World Cup
+656493,2015-03-26,Australia,India,Australia,bat,Australia,95,0,Sydney Cricket Ground,ICC Cricket World Cup
+656495,2015-03-29,Australia,New Zealand,New Zealand,bat,Australia,0,7,Melbourne Cricket Ground,ICC Cricket World Cup

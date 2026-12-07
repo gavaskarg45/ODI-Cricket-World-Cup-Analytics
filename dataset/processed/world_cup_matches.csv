@@ -1,0 +1,266 @@
+Match_ID,Date,Year,Team_1,Team_2,Venue,City,Toss_Winner,Toss_Decision,Match_Winner,Win_By_Runs,Win_By_Wickets,Player_of_Match,Match_Type,Total_Overs,Tournament,Stage,Match_Number
+1144483,2019-05-30,2019,England,South Africa,The Oval,London,South Africa,field,England,104,0,BA Stokes,ODI,50,World Cup,Unknown,1
+1144484,2019-05-31,2019,Pakistan,West Indies,Trent Bridge,Nottingham,West Indies,field,West Indies,0,7,O Thomas,ODI,50,World Cup,Unknown,2
+1144485,2019-06-01,2019,New Zealand,Sri Lanka,"Sophia Gardens, Cardiff",Cardiff,New Zealand,field,New Zealand,0,10,MJ Henry,ODI,50,World Cup,Unknown,3
+1144487,2019-06-02,2019,Bangladesh,South Africa,The Oval,London,South Africa,field,Bangladesh,21,0,Shakib Al Hasan,ODI,50,World Cup,Unknown,5
+1144488,2019-06-03,2019,England,Pakistan,Trent Bridge,Nottingham,England,field,Pakistan,14,0,Mohammad Hafeez,ODI,50,World Cup,Unknown,6
+1144490,2019-06-05,2019,India,South Africa,"The Rose Bowl, Southampton",Southampton,South Africa,bat,India,0,6,RG Sharma,ODI,50,World Cup,Unknown,8
+1144491,2019-06-05,2019,Bangladesh,New Zealand,The Oval,London,New Zealand,field,New Zealand,0,2,LRPL Taylor,ODI,50,World Cup,Unknown,9
+1144492,2019-06-06,2019,Australia,West Indies,Trent Bridge,Nottingham,West Indies,field,Australia,15,0,NM Coulter-Nile,ODI,50,World Cup,Unknown,10
+1144494,2019-06-08,2019,England,Bangladesh,"Sophia Gardens, Cardiff",Cardiff,Bangladesh,field,England,106,0,JJ Roy,ODI,50,World Cup,Unknown,12
+1144496,2019-06-09,2019,Australia,India,The Oval,London,India,bat,India,36,0,S Dhawan,ODI,50,World Cup,Unknown,14
+1144497,2019-06-10,2019,South Africa,West Indies,"The Rose Bowl, Southampton",Southampton,West Indies,field,,0,0,Not Available,ODI,50,World Cup,Unknown,15
+1144499,2019-06-12,2019,Australia,Pakistan,"The County Ground, Taunton",Taunton,Pakistan,field,Australia,41,0,DA Warner,ODI,50,World Cup,Unknown,17
+1144501,2019-06-14,2019,England,West Indies,"The Rose Bowl, Southampton",Southampton,England,field,England,0,8,JE Root,ODI,50,World Cup,Unknown,19
+1144502,2019-06-15,2019,Australia,Sri Lanka,The Oval,London,Sri Lanka,field,Australia,87,0,AJ Finch,ODI,50,World Cup,Unknown,20
+1144504,2019-06-16,2019,India,Pakistan,Old Trafford,Manchester,Pakistan,field,India,89,0,RG Sharma,ODI,50,World Cup,Unknown,22
+1144505,2019-06-17,2019,Bangladesh,West Indies,"The County Ground, Taunton",Taunton,Bangladesh,field,Bangladesh,0,7,Shakib Al Hasan,ODI,50,World Cup,Unknown,23
+1144507,2019-06-19,2019,New Zealand,South Africa,Edgbaston,Birmingham,New Zealand,field,New Zealand,0,4,KS Williamson,ODI,50,World Cup,Unknown,25
+1144508,2019-06-20,2019,Australia,Bangladesh,Trent Bridge,Nottingham,Australia,bat,Australia,48,0,DA Warner,ODI,50,World Cup,Unknown,26
+1144509,2019-06-21,2019,England,Sri Lanka,Headingley,Leeds,Sri Lanka,bat,Sri Lanka,20,0,SL Malinga,ODI,50,World Cup,Unknown,27
+1144511,2019-06-22,2019,New Zealand,West Indies,Old Trafford,Manchester,West Indies,field,New Zealand,5,0,KS Williamson,ODI,50,World Cup,Unknown,29
+1144512,2019-06-23,2019,Pakistan,South Africa,Lord's,London,Pakistan,bat,Pakistan,49,0,Haris Sohail,ODI,50,World Cup,Unknown,30
+1144514,2019-06-25,2019,England,Australia,Lord's,London,England,field,Australia,64,0,AJ Finch,ODI,50,World Cup,Unknown,32
+1144515,2019-06-26,2019,New Zealand,Pakistan,Edgbaston,Birmingham,New Zealand,bat,Pakistan,0,6,Babar Azam,ODI,50,World Cup,Unknown,33
+1144516,2019-06-27,2019,India,West Indies,Old Trafford,Manchester,India,bat,India,125,0,V Kohli,ODI,50,World Cup,Unknown,34
+1144517,2019-06-28,2019,South Africa,Sri Lanka,"Riverside Ground, Chester-le-Street",Chester-le-Street,South Africa,field,South Africa,0,9,D Pretorius,ODI,50,World Cup,Unknown,35
+1144519,2019-06-29,2019,Australia,New Zealand,Lord's,London,Australia,bat,Australia,86,0,AT Carey,ODI,50,World Cup,Unknown,37
+1144520,2019-06-30,2019,England,India,Edgbaston,Birmingham,England,bat,England,31,0,JM Bairstow,ODI,50,World Cup,Unknown,38
+1144521,2019-07-01,2019,Sri Lanka,West Indies,"Riverside Ground, Chester-le-Street",Chester-le-Street,West Indies,field,Sri Lanka,23,0,WIA Fernando,ODI,50,World Cup,Unknown,39
+1144522,2019-07-02,2019,Bangladesh,India,Edgbaston,Birmingham,India,bat,India,28,0,RG Sharma,ODI,50,World Cup,Unknown,40
+1144523,2019-07-03,2019,England,New Zealand,"Riverside Ground, Chester-le-Street",Chester-le-Street,England,bat,England,119,0,JM Bairstow,ODI,50,World Cup,Unknown,41
+1144525,2019-07-05,2019,Bangladesh,Pakistan,Lord's,London,Pakistan,bat,Pakistan,94,0,Shaheen Shah Afridi,ODI,50,World Cup,Unknown,43
+1144526,2019-07-06,2019,India,Sri Lanka,Headingley,Leeds,Sri Lanka,bat,India,0,7,RG Sharma,ODI,50,World Cup,Unknown,44
+1144527,2019-07-06,2019,Australia,South Africa,Old Trafford,Manchester,South Africa,bat,South Africa,10,0,F du Plessis,ODI,50,World Cup,Unknown,45
+1144528,2019-07-09,2019,India,New Zealand,Old Trafford,Manchester,New Zealand,bat,New Zealand,18,0,MJ Henry,ODI,50,World Cup,Semi Final,Unknown
+1144529,2019-07-11,2019,Australia,England,Edgbaston,Birmingham,Australia,bat,England,0,8,CR Woakes,ODI,50,World Cup,Semi Final,Unknown
+1144530,2019-07-14,2019,England,New Zealand,Lord's,London,New Zealand,bat,,0,0,BA Stokes,ODI,50,World Cup,Final,Unknown
+1384392,2023-10-05,2023,England,New Zealand,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,New Zealand,field,New Zealand,0,9,R Ravindra,ODI,50,ICC Cricket World Cup,Unknown,1
+1384393,2023-10-06,2023,Pakistan,Netherlands,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Netherlands,field,Pakistan,81,0,Saud Shakeel,ODI,50,ICC Cricket World Cup,Unknown,2
+1384395,2023-10-07,2023,South Africa,Sri Lanka,Arun Jaitley Stadium,Delhi,Sri Lanka,field,South Africa,102,0,AK Markram,ODI,50,ICC Cricket World Cup,Unknown,4
+1384396,2023-10-08,2023,Australia,India,MA Chidambaram Stadium,Chennai,Australia,bat,India,0,6,KL Rahul,ODI,50,ICC Cricket World Cup,Unknown,5
+1384397,2023-10-09,2023,New Zealand,Netherlands,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Netherlands,field,New Zealand,99,0,MJ Santner,ODI,50,ICC Cricket World Cup,Unknown,6
+1384398,2023-10-10,2023,England,Bangladesh,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,Bangladesh,field,England,137,0,DJ Malan,ODI,50,ICC Cricket World Cup,Unknown,7
+1384399,2023-10-10,2023,Sri Lanka,Pakistan,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sri Lanka,bat,Pakistan,0,6,Mohammad Rizwan,ODI,50,ICC Cricket World Cup,Unknown,8
+1384401,2023-10-12,2023,South Africa,Australia,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Australia,field,South Africa,134,0,Q de Kock,ODI,50,ICC Cricket World Cup,Unknown,10
+1384402,2023-10-13,2023,Bangladesh,New Zealand,MA Chidambaram Stadium,Chennai,New Zealand,field,New Zealand,0,8,LH Ferguson,ODI,50,ICC Cricket World Cup,Unknown,11
+1384403,2023-10-14,2023,Pakistan,India,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,India,field,India,0,7,JJ Bumrah,ODI,50,ICC Cricket World Cup,Unknown,12
+1384405,2023-10-16,2023,Sri Lanka,Australia,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Sri Lanka,bat,Australia,0,5,A Zampa,ODI,50,ICC Cricket World Cup,Unknown,14
+1384406,2023-10-17,2023,Netherlands,South Africa,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,South Africa,field,Netherlands,38,0,SA Edwards,ODI,50,ICC Cricket World Cup,Unknown,15
+1384408,2023-10-19,2023,Bangladesh,India,"Maharashtra Cricket Association Stadium, Pune",Pune,Bangladesh,bat,India,0,7,V Kohli,ODI,50,ICC Cricket World Cup,Unknown,17
+1384409,2023-10-20,2023,Australia,Pakistan,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Pakistan,field,Australia,62,0,DA Warner,ODI,50,ICC Cricket World Cup,Unknown,18
+1384410,2023-10-21,2023,Netherlands,Sri Lanka,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Netherlands,bat,Sri Lanka,0,5,S Samarawickrama,ODI,50,ICC Cricket World Cup,Unknown,19
+1384411,2023-10-21,2023,South Africa,England,"Wankhede Stadium, Mumbai",Mumbai,England,field,South Africa,229,0,H Klaasen,ODI,50,ICC Cricket World Cup,Unknown,20
+1384412,2023-10-22,2023,New Zealand,India,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,India,field,India,0,4,Mohammed Shami,ODI,50,ICC Cricket World Cup,Unknown,21
+1384414,2023-10-24,2023,South Africa,Bangladesh,"Wankhede Stadium, Mumbai",Mumbai,South Africa,bat,South Africa,149,0,Q de Kock,ODI,50,ICC Cricket World Cup,Unknown,23
+1384415,2023-10-25,2023,Australia,Netherlands,Arun Jaitley Stadium,Delhi,Australia,bat,Australia,309,0,GJ Maxwell,ODI,50,ICC Cricket World Cup,Unknown,24
+1384416,2023-10-26,2023,England,Sri Lanka,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,England,bat,Sri Lanka,0,8,CBRLS Kumara,ODI,50,ICC Cricket World Cup,Unknown,25
+1384417,2023-10-27,2023,Pakistan,South Africa,MA Chidambaram Stadium,Chennai,Pakistan,bat,South Africa,0,1,T Shamsi,ODI,50,ICC Cricket World Cup,Unknown,26
+1384418,2023-10-28,2023,Australia,New Zealand,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,New Zealand,field,Australia,5,0,TM Head,ODI,50,ICC Cricket World Cup,Unknown,27
+1384419,2023-10-28,2023,Netherlands,Bangladesh,"Eden Gardens, Kolkata",Kolkata,Netherlands,bat,Netherlands,87,0,PA van Meekeren,ODI,50,ICC Cricket World Cup,Unknown,28
+1384420,2023-10-29,2023,India,England,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,England,field,India,100,0,RG Sharma,ODI,50,ICC Cricket World Cup,Unknown,29
+1384422,2023-10-31,2023,Bangladesh,Pakistan,"Eden Gardens, Kolkata",Kolkata,Bangladesh,bat,Pakistan,0,7,Fakhar Zaman,ODI,50,ICC Cricket World Cup,Unknown,31
+1384423,2023-11-01,2023,South Africa,New Zealand,"Maharashtra Cricket Association Stadium, Pune",Pune,New Zealand,field,South Africa,190,0,HE van der Dussen,ODI,50,ICC Cricket World Cup,Unknown,32
+1384424,2023-11-02,2023,India,Sri Lanka,"Wankhede Stadium, Mumbai",Mumbai,Sri Lanka,field,India,302,0,Mohammed Shami,ODI,50,ICC Cricket World Cup,Unknown,33
+1384426,2023-11-04,2023,New Zealand,Pakistan,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Pakistan,field,Pakistan,21,0,Fakhar Zaman,ODI,50,ICC Cricket World Cup,Unknown,35
+1384427,2023-11-04,2023,Australia,England,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,England,field,Australia,33,0,A Zampa,ODI,50,ICC Cricket World Cup,Unknown,36
+1384428,2023-11-05,2023,India,South Africa,"Eden Gardens, Kolkata",Kolkata,India,bat,India,243,0,V Kohli,ODI,50,ICC Cricket World Cup,Unknown,37
+1384429,2023-11-06,2023,Sri Lanka,Bangladesh,Arun Jaitley Stadium,Delhi,Bangladesh,field,Bangladesh,0,3,Shakib Al Hasan,ODI,50,ICC Cricket World Cup,Unknown,38
+1384431,2023-11-08,2023,England,Netherlands,"Maharashtra Cricket Association Stadium, Pune",Pune,England,bat,England,160,0,BA Stokes,ODI,50,ICC Cricket World Cup,Unknown,40
+1384432,2023-11-09,2023,Sri Lanka,New Zealand,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,New Zealand,field,New Zealand,0,5,TA Boult,ODI,50,ICC Cricket World Cup,Unknown,41
+1384434,2023-11-11,2023,Bangladesh,Australia,"Maharashtra Cricket Association Stadium, Pune",Pune,Australia,field,Australia,0,8,MR Marsh,ODI,50,ICC Cricket World Cup,Unknown,43
+1384435,2023-11-11,2023,England,Pakistan,"Eden Gardens, Kolkata",Kolkata,England,bat,England,93,0,DJ Willey,ODI,50,ICC Cricket World Cup,Unknown,44
+1384436,2023-11-12,2023,India,Netherlands,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,India,bat,India,160,0,SS Iyer,ODI,50,ICC Cricket World Cup,Unknown,45
+1384437,2023-11-15,2023,India,New Zealand,"Wankhede Stadium, Mumbai",Mumbai,India,bat,India,70,0,Mohammed Shami,ODI,50,ICC Cricket World Cup,Semi Final,Unknown
+1384438,2023-11-16,2023,South Africa,Australia,"Eden Gardens, Kolkata",Kolkata,South Africa,bat,Australia,0,3,TM Head,ODI,50,ICC Cricket World Cup,Semi Final,Unknown
+1384439,2023-11-19,2023,India,Australia,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Australia,field,Australia,0,6,TM Head,ODI,50,ICC Cricket World Cup,Final,Unknown
+247457,2007-03-13,2007,West Indies,Pakistan,Sabina Park,Jamaica,Pakistan,field,West Indies,54,0,DR Smith,ODI,50,ICC World Cup,Unknown,1
+247458,2007-03-14,2007,Australia,Scotland,"Warner Park, St Kitts",St Kitts,Scotland,field,Australia,203,0,RT Ponting,ODI,50,ICC World Cup,Unknown,2
+247460,2007-03-15,2007,Bermuda,Sri Lanka,"Queen's Park Oval, Port of Spain, Trinidad",Trinidad,Sri Lanka,bat,Sri Lanka,243,0,DPMD Jayawardene,ODI,50,ICC World Cup,Unknown,4
+247461,2007-03-15,2007,Ireland,Zimbabwe,Sabina Park,Jamaica,Zimbabwe,field,,0,0,JP Bray,ODI,50,ICC World Cup,Unknown,5
+247462,2007-03-16,2007,Netherlands,South Africa,"Warner Park, St Kitts",St Kitts,Netherlands,field,South Africa,221,0,HH Gibbs,ODI,50,ICC World Cup,Unknown,7
+247463,2007-03-16,2007,England,New Zealand,"Beausejour Stadium, Gros Islet, St Lucia",St Lucia,New Zealand,field,New Zealand,0,6,SB Styris,ODI,50,ICC World Cup,Unknown,6
+247464,2007-03-17,2007,Bangladesh,India,"Queen's Park Oval, Port of Spain, Trinidad",Trinidad,India,bat,Bangladesh,0,5,Mashrafe Mortaza,ODI,50,ICC World Cup,Unknown,8
+247465,2007-03-17,2007,Ireland,Pakistan,Sabina Park,Jamaica,Ireland,field,Ireland,0,3,NJ O'Brien,ODI,50,ICC World Cup,Unknown,9
+247466,2007-03-18,2007,Australia,Netherlands,"Warner Park, St Kitts",St Kitts,Australia,bat,Australia,229,0,BJ Hodge,ODI,50,ICC World Cup,Unknown,10
+247467,2007-03-18,2007,Canada,England,"Beausejour Stadium, Gros Islet, St Lucia",St Lucia,Canada,field,England,51,0,PD Collingwood,ODI,50,ICC World Cup,Unknown,11
+247468,2007-03-19,2007,Bermuda,India,"Queen's Park Oval, Port of Spain, Trinidad",Trinidad,Bermuda,field,India,257,0,V Sehwag,ODI,50,ICC World Cup,Unknown,12
+247469,2007-03-19,2007,West Indies,Zimbabwe,Sabina Park,Jamaica,West Indies,field,West Indies,0,6,SC Williams,ODI,50,ICC World Cup,Unknown,13
+247470,2007-03-20,2007,Scotland,South Africa,"Warner Park, St Kitts",St Kitts,South Africa,field,South Africa,0,7,GC Smith,ODI,50,ICC World Cup,Unknown,15
+247471,2007-03-20,2007,Kenya,New Zealand,"Beausejour Stadium, Gros Islet, St Lucia",St Lucia,Kenya,field,New Zealand,148,0,LRPL Taylor,ODI,50,ICC World Cup,Unknown,14
+247472,2007-03-21,2007,Bangladesh,Sri Lanka,"Queen's Park Oval, Port of Spain, Trinidad",Trinidad,Bangladesh,field,Sri Lanka,198,0,ST Jayasuriya,ODI,50,ICC World Cup,Unknown,16
+247473,2007-03-21,2007,Pakistan,Zimbabwe,Sabina Park,Jamaica,Zimbabwe,field,Pakistan,93,0,Imran Nazir,ODI,50,ICC World Cup,Unknown,17
+247474,2007-03-22,2007,Netherlands,Scotland,"Warner Park, St Kitts",St Kitts,Netherlands,field,Netherlands,0,8,WF Stelling,ODI,50,ICC World Cup,Unknown,19
+247475,2007-03-22,2007,Canada,New Zealand,"Beausejour Stadium, Gros Islet, St Lucia",St Lucia,Canada,field,New Zealand,114,0,L Vincent,ODI,50,ICC World Cup,Unknown,18
+247476,2007-03-23,2007,India,Sri Lanka,"Queen's Park Oval, Port of Spain, Trinidad",Trinidad,India,field,Sri Lanka,69,0,M Muralitharan,ODI,50,ICC World Cup,Unknown,20
+247477,2007-03-23,2007,West Indies,Ireland,Sabina Park,Jamaica,Ireland,bat,West Indies,0,8,S Chanderpaul,ODI,50,ICC World Cup,Unknown,21
+247478,2007-03-24,2007,Australia,South Africa,"Warner Park, St Kitts",St Kitts,South Africa,field,Australia,83,0,ML Hayden,ODI,50,ICC World Cup,Unknown,22
+247479,2007-03-24,2007,England,Kenya,"Beausejour Stadium, Gros Islet, St Lucia",St Lucia,Kenya,bat,England,0,7,EC Joyce,ODI,50,ICC World Cup,Unknown,23
+247480,2007-03-25,2007,Bangladesh,Bermuda,"Queen's Park Oval, Port of Spain, Trinidad",Trinidad,Bangladesh,field,Bangladesh,0,7,Mohammad Ashraful,ODI,50,ICC World Cup,Unknown,24
+247481,2007-03-27,2007,West Indies,Australia,"Sir Vivian Richards Stadium, North Sound, Antigua",Antigua,West Indies,field,Australia,103,0,ML Hayden,ODI,50,ICC World Cup,Unknown,25
+247482,2007-03-28,2007,South Africa,Sri Lanka,"Providence Stadium, Guyana",Guyana,Sri Lanka,bat,South Africa,0,1,"CK Langeveldt, SL Malinga",ODI,50,ICC World Cup,Unknown,26
+247483,2007-03-29,2007,West Indies,New Zealand,"Sir Vivian Richards Stadium, North Sound, Antigua",Antigua,New Zealand,field,New Zealand,0,7,JDP Oram,ODI,50,ICC World Cup,Unknown,27
+247484,2007-03-30,2007,England,Ireland,"Providence Stadium, Guyana",Guyana,England,bat,England,48,0,PD Collingwood,ODI,50,ICC World Cup,Unknown,28
+247485,2007-03-31,2007,Australia,Bangladesh,"Sir Vivian Richards Stadium, North Sound, Antigua",Antigua,Australia,field,Australia,0,10,GD McGrath,ODI,50,ICC World Cup,Unknown,29
+247486,2007-04-01,2007,West Indies,Sri Lanka,"Providence Stadium, Guyana",Guyana,West Indies,field,Sri Lanka,113,0,ST Jayasuriya,ODI,50,ICC World Cup,Unknown,30
+247487,2007-04-02,2007,Bangladesh,New Zealand,"Sir Vivian Richards Stadium, North Sound, Antigua",Antigua,New Zealand,field,New Zealand,0,9,SE Bond,ODI,50,ICC World Cup,Unknown,31
+247488,2007-04-03,2007,Ireland,South Africa,"Providence Stadium, Guyana",Guyana,South Africa,field,South Africa,0,7,JH Kallis,ODI,50,ICC World Cup,Unknown,32
+247489,2007-04-04,2007,England,Sri Lanka,"Sir Vivian Richards Stadium, North Sound, Antigua",Antigua,England,field,Sri Lanka,2,0,RS Bopara,ODI,50,ICC World Cup,Unknown,33
+247490,2007-04-07,2007,Bangladesh,South Africa,"Providence Stadium, Guyana",Guyana,South Africa,field,Bangladesh,67,0,Mohammad Ashraful,ODI,50,ICC World Cup,Unknown,34
+247491,2007-04-08,2007,Australia,England,"Sir Vivian Richards Stadium, North Sound, Antigua",Antigua,England,bat,Australia,0,7,SW Tait,ODI,50,ICC World Cup,Unknown,35
+247492,2007-04-09,2007,Ireland,New Zealand,"Providence Stadium, Guyana",Guyana,New Zealand,bat,New Zealand,129,0,PG Fulton,ODI,50,ICC World Cup,Unknown,36
+247493,2007-04-10,2007,West Indies,South Africa,"National Cricket Stadium, St George's, Grenada",Grenada,West Indies,field,South Africa,67,0,AB de Villiers,ODI,50,ICC World Cup,Unknown,37
+247494,2007-04-11,2007,Bangladesh,England,Kensington Oval,Barbados,England,field,England,0,4,SI Mahmood,ODI,50,ICC World Cup,Unknown,38
+247495,2007-04-12,2007,New Zealand,Sri Lanka,"National Cricket Stadium, St George's, Grenada",Grenada,New Zealand,bat,Sri Lanka,0,6,WPUJC Vaas,ODI,50,ICC World Cup,Unknown,39
+247496,2007-04-13,2007,Australia,Ireland,Kensington Oval,Barbados,Australia,field,Australia,0,9,GD McGrath,ODI,50,ICC World Cup,Unknown,40
+247497,2007-04-14,2007,New Zealand,South Africa,"National Cricket Stadium, St George's, Grenada",Grenada,New Zealand,field,New Zealand,0,5,CD McMillan,ODI,50,ICC World Cup,Unknown,41
+247498,2007-04-15,2007,Bangladesh,Ireland,Kensington Oval,Barbados,Ireland,bat,Ireland,74,0,WTS Porterfield,ODI,50,ICC World Cup,Unknown,42
+247499,2007-04-16,2007,Australia,Sri Lanka,"National Cricket Stadium, St George's, Grenada",Grenada,Sri Lanka,bat,Australia,0,7,NW Bracken,ODI,50,ICC World Cup,Unknown,43
+247500,2007-04-17,2007,England,South Africa,Kensington Oval,Barbados,England,bat,South Africa,0,9,AJ Hall,ODI,50,ICC World Cup,Unknown,44
+247501,2007-04-18,2007,Ireland,Sri Lanka,"National Cricket Stadium, St George's, Grenada",Grenada,Sri Lanka,field,Sri Lanka,0,8,MF Maharoof,ODI,50,ICC World Cup,Unknown,45
+247502,2007-04-19,2007,West Indies,Bangladesh,Kensington Oval,Barbados,Bangladesh,field,West Indies,99,0,RR Sarwan,ODI,50,ICC World Cup,Unknown,46
+247503,2007-04-20,2007,Australia,New Zealand,"National Cricket Stadium, St George's, Grenada",Grenada,Australia,bat,Australia,215,0,ML Hayden,ODI,50,ICC World Cup,Unknown,47
+247504,2007-04-21,2007,West Indies,England,Kensington Oval,Barbados,England,field,England,0,1,KP Pietersen,ODI,50,ICC World Cup,Unknown,48
+247505,2007-04-24,2007,New Zealand,Sri Lanka,Sabina Park,Jamaica,Sri Lanka,bat,Sri Lanka,81,0,DPMD Jayawardene,ODI,50,ICC World Cup,Semi Final,Unknown
+247506,2007-04-25,2007,Australia,South Africa,"Beausejour Stadium, Gros Islet, St Lucia",St Lucia,South Africa,bat,Australia,0,7,GD McGrath,ODI,50,ICC World Cup,Semi Final,Unknown
+247507,2007-04-28,2007,Australia,Sri Lanka,Kensington Oval,Barbados,Australia,bat,Australia,53,0,AC Gilchrist,ODI,50,ICC World Cup,Final,Unknown
+433558,2011-02-19,2011,Bangladesh,India,"Shere Bangla National Stadium, Mirpur",Mirpur,Bangladesh,field,India,87,0,V Sehwag,ODI,50,ICC Cricket World Cup,Unknown,1
+433559,2011-02-20,2011,Kenya,New Zealand,MA Chidambaram Stadium,Chennai,Kenya,bat,New Zealand,0,10,HK Bennett,ODI,50,ICC Cricket World Cup,Unknown,2
+433560,2011-02-20,2011,Sri Lanka,Canada,"Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa, Hambantota",Hambantota,Sri Lanka,bat,Sri Lanka,210,0,DPMD Jayawardene,ODI,50,ICC Cricket World Cup,Unknown,3
+433561,2011-02-21,2011,Australia,Zimbabwe,"Sardar Patel Stadium, Motera, Ahmedabad",Ahmedabad,Australia,bat,Australia,91,0,SR Watson,ODI,50,ICC Cricket World Cup,Unknown,4
+433562,2011-02-22,2011,England,Netherlands,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Nagpur,Netherlands,bat,England,0,6,RN ten Doeschate,ODI,50,ICC Cricket World Cup,Unknown,5
+433563,2011-02-23,2011,Kenya,Pakistan,"Mahinda Rajapaksa International Cricket Stadium, Sooriyawewa, Hambantota",Hambantota,Pakistan,bat,Pakistan,205,0,Umar Akmal,ODI,50,ICC Cricket World Cup,Unknown,6
+433564,2011-02-24,2011,South Africa,West Indies,"Feroz Shah Kotla, Delhi",Delhi,South Africa,field,South Africa,0,7,AB de Villiers,ODI,50,ICC Cricket World Cup,Unknown,7
+433565,2011-02-25,2011,Australia,New Zealand,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Nagpur,Australia,field,Australia,0,7,MG Johnson,ODI,50,ICC Cricket World Cup,Unknown,8
+433566,2011-02-25,2011,Bangladesh,Ireland,"Shere Bangla National Stadium, Mirpur",Mirpur,Bangladesh,bat,Bangladesh,27,0,Tamim Iqbal,ODI,50,ICC Cricket World Cup,Unknown,9
+433567,2011-02-26,2011,Sri Lanka,Pakistan,"R Premadasa Stadium, Colombo",Colombo,Pakistan,bat,Pakistan,11,0,Shahid Afridi,ODI,50,ICC Cricket World Cup,Unknown,10
+433568,2011-02-27,2011,India,England,"M Chinnaswamy Stadium, Bangalore",Bangalore,India,bat,,0,0,AJ Strauss,ODI,50,ICC Cricket World Cup,Unknown,11
+433569,2011-02-28,2011,Netherlands,West Indies,"Feroz Shah Kotla, Delhi",Delhi,Netherlands,field,West Indies,215,0,KAJ Roach,ODI,50,ICC Cricket World Cup,Unknown,13
+433570,2011-02-28,2011,Canada,Zimbabwe,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Nagpur,Zimbabwe,bat,Zimbabwe,175,0,T Taibu,ODI,50,ICC Cricket World Cup,Unknown,12
+433571,2011-03-01,2011,Sri Lanka,Kenya,"R Premadasa Stadium, Colombo",Colombo,Kenya,bat,Sri Lanka,0,9,SL Malinga,ODI,50,ICC Cricket World Cup,Unknown,14
+433572,2011-03-02,2011,England,Ireland,"M Chinnaswamy Stadium, Bangalore",Bangalore,England,bat,Ireland,0,3,KJ O'Brien,ODI,50,ICC Cricket World Cup,Unknown,15
+433573,2011-03-03,2011,Netherlands,South Africa,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Chandigarh,Netherlands,field,South Africa,231,0,AB de Villiers,ODI,50,ICC Cricket World Cup,Unknown,16
+433574,2011-03-03,2011,Canada,Pakistan,"R Premadasa Stadium, Colombo",Colombo,Pakistan,bat,Pakistan,46,0,Shahid Afridi,ODI,50,ICC Cricket World Cup,Unknown,17
+433575,2011-03-04,2011,New Zealand,Zimbabwe,"Sardar Patel Stadium, Motera, Ahmedabad",Ahmedabad,Zimbabwe,bat,New Zealand,0,10,MJ Guptill,ODI,50,ICC Cricket World Cup,Unknown,18
+433576,2011-03-04,2011,Bangladesh,West Indies,"Shere Bangla National Stadium, Mirpur",Mirpur,Bangladesh,bat,West Indies,0,9,KAJ Roach,ODI,50,ICC Cricket World Cup,Unknown,19
+433577,2011-03-05,2011,Sri Lanka,Australia,"R Premadasa Stadium, Colombo",Colombo,Sri Lanka,bat,,0,0,Not Available,ODI,50,ICC Cricket World Cup,Unknown,20
+433578,2011-03-06,2011,India,Ireland,"M Chinnaswamy Stadium, Bangalore",Bangalore,India,field,India,0,5,Yuvraj Singh,ODI,50,ICC Cricket World Cup,Unknown,22
+433579,2011-03-06,2011,England,South Africa,MA Chidambaram Stadium,Chennai,England,bat,England,6,0,RS Bopara,ODI,50,ICC Cricket World Cup,Unknown,21
+433580,2011-03-07,2011,Canada,Kenya,"Feroz Shah Kotla, Delhi",Delhi,Kenya,bat,Canada,0,5,H Osinde,ODI,50,ICC Cricket World Cup,Unknown,23
+433581,2011-03-08,2011,New Zealand,Pakistan,Pallekele International Cricket Stadium,Unknown,New Zealand,bat,New Zealand,110,0,LRPL Taylor,ODI,50,ICC Cricket World Cup,Unknown,24
+433582,2011-03-09,2011,India,Netherlands,"Feroz Shah Kotla, Delhi",Delhi,Netherlands,bat,India,0,5,Yuvraj Singh,ODI,50,ICC Cricket World Cup,Unknown,25
+433583,2011-03-10,2011,Sri Lanka,Zimbabwe,Pallekele International Cricket Stadium,Unknown,Zimbabwe,field,Sri Lanka,139,0,TM Dilshan,ODI,50,ICC Cricket World Cup,Unknown,26
+433584,2011-03-11,2011,Ireland,West Indies,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Chandigarh,Ireland,field,West Indies,44,0,KA Pollard,ODI,50,ICC Cricket World Cup,Unknown,27
+433585,2011-03-11,2011,Bangladesh,England,"Zahur Ahmed Chowdhury Stadium, Chittagong",Chittagong,Bangladesh,field,Bangladesh,0,2,Imrul Kayes,ODI,50,ICC Cricket World Cup,Unknown,28
+433586,2011-03-12,2011,India,South Africa,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",Nagpur,India,bat,South Africa,0,3,DW Steyn,ODI,50,ICC Cricket World Cup,Unknown,29
+433587,2011-03-13,2011,Canada,New Zealand,"Wankhede Stadium, Mumbai",Mumbai,Canada,field,New Zealand,97,0,BB McCullum,ODI,50,ICC Cricket World Cup,Unknown,30
+433588,2011-03-13,2011,Australia,Kenya,"M Chinnaswamy Stadium, Bangalore",Bangalore,Australia,bat,Australia,60,0,CO Obuya,ODI,50,ICC Cricket World Cup,Unknown,31
+433589,2011-03-14,2011,Pakistan,Zimbabwe,Pallekele International Cricket Stadium,Unknown,Zimbabwe,bat,Pakistan,0,7,Umar Gul,ODI,50,ICC Cricket World Cup,Unknown,33
+433590,2011-03-14,2011,Bangladesh,Netherlands,"Zahur Ahmed Chowdhury Stadium, Chittagong",Chittagong,Netherlands,bat,Bangladesh,0,6,Imrul Kayes,ODI,50,ICC Cricket World Cup,Unknown,32
+433591,2011-03-15,2011,Ireland,South Africa,"Eden Gardens, Kolkata",Kolkata,Ireland,field,South Africa,131,0,JP Duminy,ODI,50,ICC Cricket World Cup,Unknown,34
+433592,2011-03-16,2011,Australia,Canada,"M Chinnaswamy Stadium, Bangalore",Bangalore,Canada,bat,Australia,0,7,SR Watson,ODI,50,ICC Cricket World Cup,Unknown,35
+433593,2011-03-17,2011,England,West Indies,MA Chidambaram Stadium,Chennai,England,bat,England,18,0,JC Tredwell,ODI,50,ICC Cricket World Cup,Unknown,36
+433594,2011-03-18,2011,New Zealand,Sri Lanka,"Wankhede Stadium, Mumbai",Mumbai,Sri Lanka,bat,Sri Lanka,112,0,KC Sangakkara,ODI,50,ICC Cricket World Cup,Unknown,38
+433595,2011-03-18,2011,Ireland,Netherlands,"Eden Gardens, Kolkata",Kolkata,Ireland,field,Ireland,0,6,PR Stirling,ODI,50,ICC Cricket World Cup,Unknown,37
+433596,2011-03-19,2011,Australia,Pakistan,"R Premadasa Stadium, Colombo",Colombo,Australia,bat,Pakistan,0,4,Umar Akmal,ODI,50,ICC Cricket World Cup,Unknown,40
+433597,2011-03-19,2011,Bangladesh,South Africa,"Shere Bangla National Stadium, Mirpur",Mirpur,South Africa,bat,South Africa,206,0,LL Tsotsobe,ODI,50,ICC Cricket World Cup,Unknown,39
+433598,2011-03-20,2011,Kenya,Zimbabwe,"Eden Gardens, Kolkata",Kolkata,Zimbabwe,bat,Zimbabwe,161,0,CR Ervine,ODI,50,ICC Cricket World Cup,Unknown,41
+433599,2011-03-20,2011,India,West Indies,MA Chidambaram Stadium,Chennai,India,bat,India,80,0,Yuvraj Singh,ODI,50,ICC Cricket World Cup,Unknown,42
+433600,2011-03-23,2011,Pakistan,West Indies,"Shere Bangla National Stadium, Mirpur",Mirpur,West Indies,bat,Pakistan,0,10,Mohammad Hafeez,ODI,50,ICC Cricket World Cup,Quarter Final,Unknown
+433601,2011-03-24,2011,India,Australia,"Sardar Patel Stadium, Motera, Ahmedabad",Ahmedabad,Australia,bat,India,0,5,Yuvraj Singh,ODI,50,ICC Cricket World Cup,Quarter Final,Unknown
+433602,2011-03-25,2011,New Zealand,South Africa,"Shere Bangla National Stadium, Mirpur",Mirpur,New Zealand,bat,New Zealand,49,0,JDP Oram,ODI,50,ICC Cricket World Cup,Quarter Final,Unknown
+433603,2011-03-26,2011,Sri Lanka,England,"R Premadasa Stadium, Colombo",Colombo,England,bat,Sri Lanka,0,10,TM Dilshan,ODI,50,ICC Cricket World Cup,Quarter Final,Unknown
+433604,2011-03-29,2011,Sri Lanka,New Zealand,"R Premadasa Stadium, Colombo",Colombo,New Zealand,bat,Sri Lanka,0,5,KC Sangakkara,ODI,50,ICC Cricket World Cup,Semi Final,Unknown
+433605,2011-03-30,2011,India,Pakistan,"Punjab Cricket Association Stadium, Mohali, Chandigarh",Chandigarh,India,bat,India,29,0,SR Tendulkar,ODI,50,ICC Cricket World Cup,Semi Final,Unknown
+433606,2011-04-02,2011,India,Sri Lanka,"Wankhede Stadium, Mumbai",Mumbai,Sri Lanka,bat,India,0,6,MS Dhoni,ODI,50,ICC Cricket World Cup,Final,Unknown
+65235,2003-02-09,2003,West Indies,South Africa,"Newlands, Cape Town",Cape Town,West Indies,bat,West Indies,3,0,BC Lara,ODI,50,ICC World Cup,Unknown,1
+65236,2003-02-10,2003,Zimbabwe,Namibia,Harare Sports Club,Harare,Namibia,field,Zimbabwe,86,0,CB Wishart,ODI,50,ICC World Cup,Unknown,2
+65237,2003-02-10,2003,Sri Lanka,New Zealand,"Mangaung Oval, Bloemfontein",Bloemfontein,New Zealand,field,Sri Lanka,47,0,ST Jayasuriya,ODI,50,ICC World Cup,Unknown,3
+65238,2003-02-11,2003,Australia,Pakistan,"Wanderers Stadium, Johannesburg",Johannesburg,Pakistan,field,Australia,82,0,A Symonds,ODI,50,ICC World Cup,Unknown,4
+65239,2003-02-11,2003,Canada,Bangladesh,"Kingsmead, Durban",Durban,Canada,bat,Canada,60,0,A Codrington,ODI,50,ICC World Cup,Unknown,5
+65240,2003-02-12,2003,Kenya,South Africa,"North West Cricket Stadium, Potchefstroom",Potchefstroom,Kenya,bat,South Africa,0,10,L Klusener,ODI,50,ICC World Cup,Unknown,6
+65241,2003-02-12,2003,India,Netherlands,"Boland Park, Paarl",Paarl,India,bat,India,68,0,TBM de Leede,ODI,50,ICC World Cup,Unknown,7
+65242,2003-02-13,2003,New Zealand,West Indies,"St George's Park, Port Elizabeth",Gqeberha,West Indies,field,New Zealand,20,0,AR Adams,ODI,50,ICC World Cup,Unknown,9
+65244,2003-02-15,2003,India,Australia,"SuperSport Park, Centurion",Centurion,India,bat,Australia,0,9,JN Gillespie,ODI,50,ICC World Cup,Unknown,11
+65245,2003-02-15,2003,Canada,Kenya,"Newlands, Cape Town",Cape Town,Canada,bat,Kenya,0,4,TM Odoyo,ODI,50,ICC World Cup,Unknown,12
+65246,2003-02-16,2003,Netherlands,England,"Buffalo Park, East London",East London,England,field,England,0,6,JM Anderson,ODI,50,ICC World Cup,Unknown,13
+65247,2003-02-16,2003,Pakistan,Namibia,"Diamond Oval, Kimberley",Kimberley,Pakistan,bat,Pakistan,171,0,Wasim Akram,ODI,50,ICC World Cup,Unknown,14
+65248,2003-02-16,2003,South Africa,New Zealand,"Wanderers Stadium, Johannesburg",Johannesburg,South Africa,bat,New Zealand,0,9,SP Fleming,ODI,50,ICC World Cup,Unknown,15
+65249,2003-02-18,2003,West Indies,Bangladesh,"Willowmoore Park, Benoni",Benoni,Bangladesh,field,,0,0,Not Available,ODI,50,ICC World Cup,Unknown,16
+65250,2003-02-19,2003,India,Zimbabwe,Harare Sports Club,Harare,Zimbabwe,field,India,83,0,SR Tendulkar,ODI,50,ICC World Cup,Unknown,17
+65251,2003-02-19,2003,Canada,Sri Lanka,"Boland Park, Paarl",Paarl,Sri Lanka,field,Sri Lanka,0,9,RAP Nissanka,ODI,50,ICC World Cup,Unknown,18
+65252,2003-02-19,2003,England,Namibia,"St George's Park, Port Elizabeth",Gqeberha,Namibia,field,England,55,0,AJ Burger,ODI,50,ICC World Cup,Unknown,19
+65254,2003-02-22,2003,Bangladesh,South Africa,"Mangaung Oval, Bloemfontein",Bloemfontein,South Africa,field,South Africa,0,10,M Ntini,ODI,50,ICC World Cup,Unknown,22
+65255,2003-02-22,2003,England,Pakistan,"Newlands, Cape Town",Cape Town,England,bat,England,112,0,JM Anderson,ODI,50,ICC World Cup,Unknown,23
+65256,2003-02-23,2003,Canada,West Indies,"SuperSport Park, Centurion",Centurion,West Indies,field,West Indies,0,7,JM Davison,ODI,50,ICC World Cup,Unknown,24
+65257,2003-02-23,2003,India,Namibia,"City Oval, Pietermaritzburg",Pietermaritzburg,Namibia,field,India,181,0,SR Tendulkar,ODI,50,ICC World Cup,Unknown,25
+65258,2003-02-24,2003,Kenya,Sri Lanka,"Gymkhana Club Ground, Nairobi",Nairobi,Sri Lanka,field,Kenya,53,0,CO Obuya,ODI,50,ICC World Cup,Unknown,26
+65259,2003-02-24,2003,Zimbabwe,Australia,"Queens Sports Club, Bulawayo",Bulawayo,Zimbabwe,bat,Australia,0,7,AM Blignaut,ODI,50,ICC World Cup,Unknown,27
+65260,2003-02-25,2003,Pakistan,Netherlands,"Boland Park, Paarl",Paarl,Netherlands,field,Pakistan,97,0,Yousuf Youhana,ODI,50,ICC World Cup,Unknown,28
+65261,2003-02-26,2003,Bangladesh,New Zealand,"Diamond Oval, Kimberley",Kimberley,Bangladesh,bat,New Zealand,0,7,CD McMillan,ODI,50,ICC World Cup,Unknown,29
+65262,2003-02-26,2003,India,England,"Kingsmead, Durban",Durban,India,bat,India,82,0,A Nehra,ODI,50,ICC World Cup,Unknown,30
+65263,2003-02-27,2003,Australia,Namibia,"North West Cricket Stadium, Potchefstroom",Potchefstroom,Australia,bat,Australia,256,0,GD McGrath,ODI,50,ICC World Cup,Unknown,31
+65264,2003-02-27,2003,South Africa,Canada,"Buffalo Park, East London",East London,Canada,field,South Africa,118,0,HH Dippenaar,ODI,50,ICC World Cup,Unknown,32
+65265,2003-02-28,2003,Zimbabwe,Netherlands,"Queens Sports Club, Bulawayo",Bulawayo,Netherlands,field,Zimbabwe,99,0,HH Streak,ODI,50,ICC World Cup,Unknown,33
+65266,2003-02-28,2003,Sri Lanka,West Indies,"Newlands, Cape Town",Cape Town,Sri Lanka,bat,Sri Lanka,6,0,WPUJC Vaas,ODI,50,ICC World Cup,Unknown,34
+65267,2003-03-01,2003,Kenya,Bangladesh,"Wanderers Stadium, Johannesburg",Johannesburg,Kenya,bat,Kenya,32,0,MO Odumbe,ODI,50,ICC World Cup,Unknown,35
+65268,2003-03-01,2003,Pakistan,India,"SuperSport Park, Centurion",Centurion,Pakistan,bat,India,0,6,SR Tendulkar,ODI,50,ICC World Cup,Unknown,36
+65269,2003-03-02,2003,England,Australia,"St George's Park, Port Elizabeth",Gqeberha,England,bat,Australia,0,2,AJ Bichel,ODI,50,ICC World Cup,Unknown,37
+65270,2003-03-03,2003,Canada,New Zealand,"Willowmoore Park, Benoni",Benoni,New Zealand,field,New Zealand,0,5,JM Davison,ODI,50,ICC World Cup,Unknown,38
+65271,2003-03-03,2003,Netherlands,Namibia,"Mangaung Oval, Bloemfontein",Bloemfontein,Netherlands,bat,Netherlands,64,0,JF Kloppenburg,ODI,50,ICC World Cup,Unknown,39
+65272,2003-03-03,2003,Sri Lanka,South Africa,"Kingsmead, Durban",Durban,Sri Lanka,bat,,0,0,MS Atapattu,ODI,50,ICC World Cup,Unknown,40
+65273,2003-03-04,2003,Pakistan,Zimbabwe,"Queens Sports Club, Bulawayo",Bulawayo,Pakistan,bat,,0,0,Not Available,ODI,50,ICC World Cup,Unknown,41
+65275,2003-03-07,2003,Australia,Sri Lanka,"SuperSport Park, Centurion",Centurion,Australia,bat,Australia,96,0,RT Ponting,ODI,50,ICC World Cup,Super Sixes,Unknown
+65276,2003-03-07,2003,Kenya,India,"Newlands, Cape Town",Cape Town,Kenya,bat,India,0,6,SC Ganguly,ODI,50,ICC World Cup,Super Sixes,Unknown
+65277,2003-03-08,2003,Zimbabwe,New Zealand,"Mangaung Oval, Bloemfontein",Bloemfontein,Zimbabwe,bat,New Zealand,0,6,NJ Astle,ODI,50,ICC World Cup,Super Sixes,Unknown
+65278,2003-03-10,2003,India,Sri Lanka,"Wanderers Stadium, Johannesburg",Johannesburg,Sri Lanka,field,India,183,0,J Srinath,ODI,50,ICC World Cup,Super Sixes,Unknown
+65279,2003-03-11,2003,Australia,New Zealand,"St George's Park, Port Elizabeth",Gqeberha,New Zealand,field,Australia,96,0,SE Bond,ODI,50,ICC World Cup,Super Sixes,Unknown
+65280,2003-03-12,2003,Zimbabwe,Kenya,"Mangaung Oval, Bloemfontein",Bloemfontein,Zimbabwe,bat,Kenya,0,7,MA Suji,ODI,50,ICC World Cup,Super Sixes,Unknown
+65281,2003-03-14,2003,New Zealand,India,"SuperSport Park, Centurion",Centurion,India,field,India,0,7,Z Khan,ODI,50,ICC World Cup,Super Sixes,Unknown
+65282,2003-03-15,2003,Sri Lanka,Zimbabwe,"Buffalo Park, East London",East London,Sri Lanka,bat,Sri Lanka,74,0,MS Atapattu,ODI,50,ICC World Cup,Super Sixes,Unknown
+65283,2003-03-15,2003,Kenya,Australia,"Kingsmead, Durban",Durban,Australia,field,Australia,0,5,AY Karim,ODI,50,ICC World Cup,Super Sixes,Unknown
+65284,2003-03-18,2003,Australia,Sri Lanka,"St George's Park, Port Elizabeth",Gqeberha,Australia,bat,Australia,48,0,A Symonds,ODI,50,ICC World Cup,Semi Final,Unknown
+65285,2003-03-20,2003,India,Kenya,"Kingsmead, Durban",Durban,India,bat,India,91,0,SC Ganguly,ODI,50,ICC World Cup,Semi Final,Unknown
+65286,2003-03-23,2003,Australia,India,"Wanderers Stadium, Johannesburg",Johannesburg,India,field,Australia,125,0,RT Ponting,ODI,50,ICC World Cup,Final,Unknown
+656399,2015-02-14,2015,New Zealand,Sri Lanka,"Hagley Oval, Christchurch",Christchurch,Sri Lanka,field,New Zealand,98,0,CJ Anderson,ODI,50,ICC Cricket World Cup,Unknown,1
+656401,2015-02-14,2015,Australia,England,Melbourne Cricket Ground,Unknown,England,field,Australia,111,0,AJ Finch,ODI,50,ICC Cricket World Cup,Unknown,2
+656403,2015-02-15,2015,South Africa,Zimbabwe,"Seddon Park, Hamilton",Hamilton,Zimbabwe,field,South Africa,62,0,DA Miller,ODI,50,ICC Cricket World Cup,Unknown,3
+656405,2015-02-15,2015,India,Pakistan,Adelaide Oval,Unknown,India,bat,India,76,0,V Kohli,ODI,50,ICC Cricket World Cup,Unknown,4
+656407,2015-02-16,2015,Ireland,West Indies,"Saxton Oval, Nelson",Nelson,Ireland,field,Ireland,0,4,PR Stirling,ODI,50,ICC Cricket World Cup,Unknown,5
+656409,2015-02-17,2015,New Zealand,Scotland,"University Oval, Dunedin",Dunedin,New Zealand,field,New Zealand,0,3,TA Boult,ODI,50,ICC Cricket World Cup,Unknown,6
+656413,2015-02-19,2015,United Arab Emirates,Zimbabwe,"Saxton Oval, Nelson",Nelson,Zimbabwe,field,Zimbabwe,0,4,SC Williams,ODI,50,ICC Cricket World Cup,Unknown,8
+656415,2015-02-20,2015,New Zealand,England,"Westpac Stadium, Wellington",Wellington,England,bat,New Zealand,0,8,TG Southee,ODI,50,ICC Cricket World Cup,Unknown,9
+656417,2015-02-21,2015,Pakistan,West Indies,"Hagley Oval, Christchurch",Christchurch,Pakistan,field,West Indies,150,0,AD Russell,ODI,50,ICC Cricket World Cup,Unknown,10
+656423,2015-02-22,2015,India,South Africa,Melbourne Cricket Ground,Unknown,India,bat,India,130,0,S Dhawan,ODI,50,ICC Cricket World Cup,Unknown,13
+656425,2015-02-23,2015,England,Scotland,"Hagley Oval, Christchurch",Christchurch,Scotland,field,England,119,0,MM Ali,ODI,50,ICC Cricket World Cup,Unknown,14
+656427,2015-02-24,2015,West Indies,Zimbabwe,"Manuka Oval, Canberra",Canberra,West Indies,bat,West Indies,73,0,CH Gayle,ODI,50,ICC Cricket World Cup,Unknown,15
+656429,2015-02-25,2015,Ireland,United Arab Emirates,Brisbane Cricket Ground,Brisbane,Ireland,field,Ireland,0,2,GC Wilson,ODI,50,ICC Cricket World Cup,Unknown,16
+656433,2015-02-26,2015,Bangladesh,Sri Lanka,Melbourne Cricket Ground,Unknown,Sri Lanka,bat,Sri Lanka,92,0,TM Dilshan,ODI,50,ICC Cricket World Cup,Unknown,18
+656435,2015-02-27,2015,South Africa,West Indies,Sydney Cricket Ground,Unknown,South Africa,bat,South Africa,257,0,AB de Villiers,ODI,50,ICC Cricket World Cup,Unknown,19
+656437,2015-02-28,2015,New Zealand,Australia,"Eden Park, Auckland",Auckland,Australia,bat,New Zealand,0,1,TA Boult,ODI,50,ICC Cricket World Cup,Unknown,20
+656439,2015-02-28,2015,India,United Arab Emirates,"WACA, Perth",Perth,United Arab Emirates,bat,India,0,9,R Ashwin,ODI,50,ICC Cricket World Cup,Unknown,21
+656441,2015-03-01,2015,England,Sri Lanka,"Westpac Stadium, Wellington",Wellington,England,bat,Sri Lanka,0,9,KC Sangakkara,ODI,50,ICC Cricket World Cup,Unknown,22
+656443,2015-03-01,2015,Pakistan,Zimbabwe,Brisbane Cricket Ground,Brisbane,Pakistan,bat,Pakistan,20,0,Wahab Riaz,ODI,50,ICC Cricket World Cup,Unknown,23
+656445,2015-03-03,2015,Ireland,South Africa,"Manuka Oval, Canberra",Canberra,South Africa,bat,South Africa,201,0,HM Amla,ODI,50,ICC Cricket World Cup,Unknown,24
+656447,2015-03-04,2015,Pakistan,United Arab Emirates,"McLean Park, Napier",Napier,United Arab Emirates,field,Pakistan,129,0,Ahmed Shehzad,ODI,50,ICC Cricket World Cup,Unknown,25
+656451,2015-03-05,2015,Bangladesh,Scotland,"Saxton Oval, Nelson",Nelson,Bangladesh,field,Bangladesh,0,6,KJ Coetzer,ODI,50,ICC Cricket World Cup,Unknown,27
+656453,2015-03-06,2015,India,West Indies,"WACA, Perth",Perth,West Indies,bat,India,0,4,Mohammed Shami,ODI,50,ICC Cricket World Cup,Unknown,28
+656455,2015-03-07,2015,Pakistan,South Africa,"Eden Park, Auckland",Auckland,South Africa,field,Pakistan,29,0,Sarfraz Ahmed,ODI,50,ICC Cricket World Cup,Unknown,29
+656457,2015-03-07,2015,Ireland,Zimbabwe,"Bellerive Oval, Hobart",Hobart,Zimbabwe,field,Ireland,5,0,EC Joyce,ODI,50,ICC Cricket World Cup,Unknown,30
+656461,2015-03-08,2015,Australia,Sri Lanka,Sydney Cricket Ground,Unknown,Australia,bat,Australia,64,0,GJ Maxwell,ODI,50,ICC Cricket World Cup,Unknown,32
+656463,2015-03-09,2015,Bangladesh,England,Adelaide Oval,Unknown,England,field,Bangladesh,15,0,Mahmudullah,ODI,50,ICC Cricket World Cup,Unknown,33
+656465,2015-03-10,2015,India,Ireland,"Seddon Park, Hamilton",Hamilton,Ireland,bat,India,0,8,S Dhawan,ODI,50,ICC Cricket World Cup,Unknown,34
+656467,2015-03-11,2015,Scotland,Sri Lanka,"Bellerive Oval, Hobart",Hobart,Sri Lanka,bat,Sri Lanka,148,0,KC Sangakkara,ODI,50,ICC Cricket World Cup,Unknown,35
+656469,2015-03-12,2015,South Africa,United Arab Emirates,"Westpac Stadium, Wellington",Wellington,United Arab Emirates,field,South Africa,146,0,AB de Villiers,ODI,50,ICC Cricket World Cup,Unknown,36
+656471,2015-03-13,2015,New Zealand,Bangladesh,"Seddon Park, Hamilton",Hamilton,New Zealand,field,New Zealand,0,3,MJ Guptill,ODI,50,ICC Cricket World Cup,Unknown,37
+656475,2015-03-14,2015,India,Zimbabwe,"Eden Park, Auckland",Auckland,India,field,India,0,6,SK Raina,ODI,50,ICC Cricket World Cup,Unknown,39
+656477,2015-03-14,2015,Australia,Scotland,"Bellerive Oval, Hobart",Hobart,Australia,field,Australia,0,7,MA Starc,ODI,50,ICC Cricket World Cup,Unknown,40
+656479,2015-03-15,2015,United Arab Emirates,West Indies,"McLean Park, Napier",Napier,West Indies,field,West Indies,0,6,JO Holder,ODI,50,ICC Cricket World Cup,Unknown,41
+656481,2015-03-15,2015,Ireland,Pakistan,Adelaide Oval,Unknown,Ireland,bat,Pakistan,0,7,Sarfraz Ahmed,ODI,50,ICC Cricket World Cup,Unknown,42
+656483,2015-03-18,2015,South Africa,Sri Lanka,Sydney Cricket Ground,Unknown,Sri Lanka,bat,South Africa,0,9,Imran Tahir,ODI,50,ICC Cricket World Cup,Quarter Final,Unknown
+656485,2015-03-19,2015,Bangladesh,India,Melbourne Cricket Ground,Unknown,India,bat,India,109,0,RG Sharma,ODI,50,ICC Cricket World Cup,Quarter Final,Unknown
+656487,2015-03-20,2015,Australia,Pakistan,Adelaide Oval,Unknown,Pakistan,bat,Australia,0,6,JR Hazlewood,ODI,50,ICC Cricket World Cup,Quarter Final,Unknown
+656489,2015-03-21,2015,New Zealand,West Indies,"Westpac Stadium, Wellington",Wellington,New Zealand,bat,New Zealand,143,0,MJ Guptill,ODI,50,ICC Cricket World Cup,Quarter Final,Unknown
+656491,2015-03-24,2015,New Zealand,South Africa,"Eden Park, Auckland",Auckland,South Africa,bat,New Zealand,0,4,GD Elliott,ODI,50,ICC Cricket World Cup,Semi Final,Unknown
+656493,2015-03-26,2015,Australia,India,Sydney Cricket Ground,Unknown,Australia,bat,Australia,95,0,SPD Smith,ODI,50,ICC Cricket World Cup,Semi Final,Unknown
+656495,2015-03-29,2015,Australia,New Zealand,Melbourne Cricket Ground,Unknown,New Zealand,bat,Australia,0,7,JP Faulkner,ODI,50,ICC Cricket World Cup,Final,Unknown
